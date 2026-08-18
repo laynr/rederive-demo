@@ -1,0 +1,40 @@
+{
+  "generated": "2026-08-17T02:27:36.456Z",
+  "upstreamSources": [
+    "changelog",
+    "marketplace",
+    "rules"
+  ],
+  "years": [
+    {
+      "year": "2019",
+      "fires": 7860,
+      "acres": 259823
+    },
+    {
+      "year": "2020",
+      "fires": 9917,
+      "acres": 4304379
+    },
+    {
+      "year": "2021",
+      "fires": 8835,
+      "acres": 2568948
+    },
+    {
+      "year": "2022",
+      "fires": 7667,
+      "acres": 362455
+    },
+    {
+      "year": "2023",
+      "fires": 7127,
+      "acres": 332722
+    }
+  ],
+  "totals": {
+    "fires": 41406,
+    "acres": 7828327
+  },
+  "worstYear": "2020"
+}

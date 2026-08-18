@@ -1,0 +1,24 @@
+{
+  "rederive": 1,
+  "inputs": [
+    {
+      "name": "raw",
+      "path": "sources/raw.csv"
+    },
+    {
+      "name": "upstream",
+      "repo": "laynr/FedRAMP",
+      "commit": "3617dd4582cfb3744d6610e701d3abaa252c234c",
+      "path": "docs/data/meta.json",
+      "sha256": "ae895235f56d8d2e459534005494842d1887dbe5a9d6f45222ec055e1b65d511"
+    }
+  ],
+  "transform": {
+    "module": "scripts/transform.mjs",
+    "entry": "derive",
+    "timeoutMs": 30000
+  },
+  "outputs": [
+    "data/report.json"
+  ]
+}
